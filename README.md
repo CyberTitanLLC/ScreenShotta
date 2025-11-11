@@ -1,0 +1,1 @@
+ScreenShotta 2.0.1 — Scroll & Stitch build (no 'tabs' permission)\nClick the toolbar icon or use Alt+Shift+S (Win/Linux) / Cmd+Shift+S (macOS).\nSaves a full-page PNG to your default Downloads folder.\n
